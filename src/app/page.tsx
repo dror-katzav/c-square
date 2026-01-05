@@ -1,12 +1,4 @@
 export default function Home() {
-  const clients = [
-    "Hadassah Hospital",
-    "Citi Bank",
-    "First Manahatte",
-    "LeO",
-    "4girls"
-  ];
-
   return (
     <div style={{ maxWidth: '1200px', margin: '0 auto', padding: '0 2rem' }}>
 
@@ -57,34 +49,6 @@ export default function Home() {
               Guiding teams through the cultural and operational shifts required to successfully implement AI solutions.
             </p>
           </div>
-        </div>
-      </section>
-
-      {/* Logos Section */}
-      <section style={{ padding: '6rem 0', textAlign: 'center', borderTop: '1px solid var(--secondary)' }}>
-        <h2 style={{ fontSize: '2.5rem', marginBottom: '4rem' }}>Trusted By</h2>
-        <div style={{
-          display: 'flex',
-          justifyContent: 'center',
-          flexWrap: 'wrap',
-          gap: '3rem',
-          alignItems: 'center'
-        }}>
-          {clients.map((client) => (
-            <div key={client} style={{
-              fontSize: '1.4rem',
-              fontWeight: 'bold',
-              color: '#94a3b8',
-              padding: '1.5rem 2.5rem',
-              border: '1px solid rgba(255,255,255,0.05)',
-              background: 'rgba(255,255,255,0.01)',
-              borderRadius: '12px',
-              minWidth: '200px',
-              transition: 'all 0.3s ease'
-            }}>
-              {client}
-            </div>
-          ))}
         </div>
       </section>
 
